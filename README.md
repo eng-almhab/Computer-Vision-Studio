@@ -93,7 +93,7 @@ The project consists of three main layers:
 
 ## Testing
 
-The project includes nine automated tests covering:
+The project includes 19 automated tests covering:
 
 - Grayscale conversion.
 - Image enhancement.
@@ -101,19 +101,21 @@ The project includes nine automated tests covering:
 - Edge detection.
 - Thresholding.
 - Morphological operations.
-- Empty image validation.
-- Invalid Canny thresholds.
-- Invalid morphological operations.
+- Image validation and invalid inputs.
+- Object counting.
+- Point ordering for document scanning.
+- Document scanner detection and error handling.
+- Application controller operations.
+- Image export.
 
-## Advanced Challenge
+Run the tests using:
 
-The project implements a Document Scanner using:
+```powershell
+python -m pytest -v
+```
 
-- Image preprocessing.
-- Edge detection.
-- Contour detection.
-- Document boundary detection.
-- Perspective transformation.
+**Test Results:** 19 passed.
+
 
 ## Output
 
